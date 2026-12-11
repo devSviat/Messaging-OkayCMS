@@ -37,6 +37,7 @@
 - PHP 8.5+
 - OkayCMS 4.5.3 (чиста або [форк](https://github.com/devSviat/OkayCMS-Fork))
 - Перевірено на PHP 8.5 — на чистій OkayCMS 4.5.3 і на форку
+- На PHP 8.6 CI перевіряє синтаксис і проганяє тести модуля на форку.
 - Встановлений та налаштований модуль **`Sviat/NovaPoshta`** (`devSviat/NovaPoshta-OkayCMS`) або старий **`Sviat/NovaPoshtaTracking`** (`devSviat/NovaPoshtaTracking-OkayCMS`), чи модуль `Sviat/Ukrposhta` для Укрпошти, чи модуль `Sviat/Meest` для Meest (сам модуль Meest перевірено лише на форку), чи модуль `Sviat/RozetkaDelivery` для ROZETKA Delivery (ще не опублікований)
 - Аккаунт у **TurboSMS** або **SMS Club**
 - Для автоматичної роботи — має бути налаштований планувальник задач OkayCMS (scheduler/cron)
